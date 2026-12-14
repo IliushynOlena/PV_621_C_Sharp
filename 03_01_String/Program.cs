@@ -173,6 +173,18 @@ string s3 = s1 + " " + s2;
 string s4 = String.Concat(s3, "!!!!!");
 Console.WriteLine(s4);
 
+string str5 = "hello world";
+Console.WriteLine(str5.IndexOf('o'));
+Console.WriteLine(str5.IndexOf("wor"));
+Console.WriteLine(str5.IndexOf("Jump"));
+
+string str6 = "   ?   Me tendo! To be honest!!!!    ";
+
+//str6 = str6.Trim(new char[] { ' ', '?', '!' });
+//str6 = str6.TrimEnd(new char[] { ' ', '?', '!' });
+str6 = str6.TrimStart(new char[] { ' ', '?', '!' });
+Console.WriteLine($"After trimming : /{str6}/");
+
 
 
 
