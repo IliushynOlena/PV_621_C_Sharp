@@ -1,4 +1,5 @@
 ﻿
+using _04_IntroToOOP;
 using System.Text;
 
 string str = "hello";
@@ -47,3 +48,14 @@ Console.WriteLine(builder);
 
 Console.WriteLine($"Size : {builder.Length}");
 Console.WriteLine($"Capacity : {builder.Capacity}");
+
+
+MyClass m = new MyClass();
+
+class NewClass : MyClass
+{
+    public NewClass()
+    {
+        name = "Olena";
+    }
+}
