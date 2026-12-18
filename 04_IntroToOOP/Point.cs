@@ -1,4 +1,6 @@
-﻿namespace _04_IntroToOOP
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace _04_IntroToOOP
 {
     partial class Point//references types
     {
@@ -52,7 +54,8 @@
         }
         */
         //Properties  Auto property   prop + TAB
-        public string Name { get; set; }
+
+        public string Name { get; set; }//null
         //public string Type { get; private set; } = "2D Point";
         public string Type { get;  } = "2D Point";//read only
 

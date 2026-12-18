@@ -103,6 +103,9 @@
             point.TestPrint();
             point.NewPrintPoint();
 
+            Point[] points = new Point[5];
+            points[0] = new Point(10, 15);
+
            
         }
     }
